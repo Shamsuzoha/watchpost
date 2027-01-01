@@ -31,6 +31,10 @@ docker compose up -d          # http://127.0.0.1:8080
 
 With a Cloudflare Tunnel token in `.env`: `docker compose --profile tunnel up -d`.
 
+## Deploying your own app
+
+I also sell the [Small Server Deploy Kit](https://gumroad.com/l/azadv) ($19): a similar setup for your own app, with server setup, automatic HTTPS, rollback and backups. Watchpost itself is free and doesn't need it.
+
 ## Tests
 
 ```bash
