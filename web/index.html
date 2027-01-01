@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Watchpost</title>
+  <meta name="description" content="Live status and 90-day uptime history.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body data-state="loading">
+  <div class="strip" aria-hidden="true"></div>
+
+  <header class="mast">
+    <a class="mark" href="/"><span class="mark-dot" aria-hidden="true"></span><span id="title">Watchpost</span></a>
+    <p class="fresh" id="fresh" aria-live="off">Loading</p>
+  </header>
+
+  <main>
+    <section class="lead" aria-live="polite">
+      <h1 id="headline">Checking.</h1>
+      <p class="lead-note" id="note"></p>
+    </section>
+
+    <section id="board" class="board" aria-label="Services"></section>
+
+    <section class="log" aria-labelledby="log-title">
+      <h2 id="log-title">Incident log</h2>
+      <ol id="incidents" class="incidents"></ol>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>A monitor is marked down after two failed checks in a row. Days are counted in <span id="tz">local time</span>.</p>
+    <p><a href="https://github.com/Shamsuzoha/watchpost">Source on GitHub</a></p>
+  </footer>
+
+  <div class="tip" id="tip" role="tooltip" hidden></div>
+  <noscript><p class="noscript">This page needs JavaScript to load the current status.</p></noscript>
+</body>
+</html>

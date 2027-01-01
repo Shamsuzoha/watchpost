@@ -1,0 +1,23 @@
+[
+  {
+    "slug": "portfolio",
+    "name": "shamsuzoha.me",
+    "url": "https://shamsuzoha.me",
+    "group": "Sites",
+    "interval": 60
+  },
+  {
+    "slug": "fittrack",
+    "name": "FitTrack",
+    "url": "https://fit-track-sigma-woad.vercel.app/",
+    "group": "Apps",
+    "interval": 120
+  },
+  {
+    "slug": "theatre-corner",
+    "name": "Theatre Corner",
+    "url": "https://theatre-corner.vercel.app",
+    "group": "Apps",
+    "interval": 120
+  }
+]
